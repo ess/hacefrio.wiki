@@ -1,0 +1,2 @@
+- [[features > api > device_registers_itself.feature]]
+- [[features > api > device_sends_an_update.feature]]
