@@ -1,4 +1,4 @@
-**Updating A Device's Sensors*
+**Updating A Device's Sensors**
 ----
   Given a collection of timestampped sensor records, import all of the records
   into the API for analysis.
