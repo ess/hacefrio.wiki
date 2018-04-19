@@ -1,4 +1,4 @@
-- [[features > admin > admin_acknowledges_an_alert.feature]]
+- [[features &gt; admin &gt; admin_acknowledges_an_alert.feature]]
 - [[features > admin > admin_blesses_a_blocked_admin.feature]]
 - [[features > admin > admin_blocks_another_admin.feature]]
 - [[features > admin > admin_invites_a_collaborator.feature]]
